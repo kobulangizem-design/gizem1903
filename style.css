@@ -1,0 +1,114 @@
+body {
+    background-color: #f4f3ef;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+}
+
+.navbar-custom {
+    background-color: #0b1320;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+    color: #e6c27a !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #e6c27a !important;
+}
+
+.btn-gold {
+    background-color: #e6c27a;
+    color: #0b1320;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 10px 25px;
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #d4af63;
+    color: #0b1320;
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    background: linear-gradient(to right, rgba(11, 19, 32, 0.95) 45%, rgba(11, 19, 32, 0.5)),
+        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+    color: white;
+    padding: 100px 0 140px 0;
+}
+
+.text-gold {
+    color: #e6c27a;
+}
+
+.stats-bar {
+    background-color: #0f172a;
+    color: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-top: -60px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stat-icon {
+    color: #e6c27a;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.topic-card {
+    background-color: #0f172a;
+    color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: none;
+    transition: transform 0.3s;
+    height: 100%;
+}
+
+.topic-card:hover {
+    transform: translateY(-8px);
+}
+
+.topic-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.badge-week {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #e6c27a;
+    color: #0b1320;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.about-section {
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.footer-custom {
+    background-color: #0b1320;
+    color: #94a3b8;
+    padding: 40px 0 20px 0;
+    margin-top: 80px;
+}

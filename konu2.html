@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Hafta: Web Tasarımı Prensipleri ve Süreçleri | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item active" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">2. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Web Tasarımı <span class="text-gold">Prensipleri ve Süreçleri</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Kullanıcı dostu, estetik ve işlevsel bir web sitesi oluşturmak için uyulması gereken temel tasarım kuralları ve adım adım proje geliştirme aşamaları.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-4 shadow" alt="Web Tasarım Süreci">
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">İyi Bir Web Tasarımı Nasıl Olmalıdır?</h3>
+                    <p class="text-muted">
+                        Web tasarımı yalnızca göze hoş gelen renkler seçmek değildir; ziyaretçinin aradığı bilgiye en hızlı ve sorunsuz şekilde ulaşmasını sağlamaktır. Başarılı bir arayüz, <strong>görsel estetik (UI)</strong> ile <strong>kullanıcı deneyimini (UX)</strong> dengeli biçimde birleştirir.
+                    </p>
+                    <div class="row g-3 mt-2">
+                        <div class="col-6">
+                            <div class="p-3 bg-light rounded-3 border-start border-warning border-4">
+                                <h6 class="fw-bold mb-1">UI (Kullanıcı Arayüzü)</h6>
+                                <small class="text-muted">Butonlar, renkler, yazı tipleri ve sayfanın görsel düzenidir.</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 bg-light rounded-3 border-start border-dark border-4">
+                                <h6 class="fw-bold mb-1">UX (Kullanıcı Deneyimi)</h6>
+                                <small class="text-muted">Ziyaretçinin siteyi kullanırken hissettiği kolaylık ve hızdır.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">Temel Web Tasarımı Prensipleri</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-palette text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Renk Uyumu ve Kontrast</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Genellikle 1 ana renk, 1 ikincil renk ve 1 vurgu rengi (60-30-10 kuralı) kullanılır. Metin ile arka plan arasında okunabilirliği artıran yüksek kontrast sağlanmalıdır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-fonts text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Tipografi ve Okunabilirlik</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Sitede en fazla 2 farklı yazı tipi ailesi tercih edilmelidir. Başlıklar ve paragraflar arasında net bir boyut hiyerarşisi kurulmalı, satır aralıkları rahat okunmalıdır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-layout-wtf text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Boşluk (Whitespace) Kullanımı</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Öğeler arasında bırakılan nefes alma alanları sayfanın karmaşık görünmesini engeller ve kullanıcının dikkatini önemli butonlara yönlendirir.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-compass text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Kolay Gezinme (Navigasyon)</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Kullanıcı hangi sayfada olduğunu bilmeli ve istediği bölüme en fazla 3 tıklamayla ulaşabilmelidir. Menü yapısı sade ve tutarlı olmalıdır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-aspect-ratio text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Hizalama ve Izgara Sistemi</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Sayfadaki tüm kutular, görseller ve metinler görünmez bir ızgara (grid) çizgisine göre hizalanarak profesyonel ve düzenli bir görünüm oluşturur.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-speedometer2 text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Hız ve Mobil Uyumluluk</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Görseller optimize edilerek sayfa açılış hızı yüksek tutulmalı ve tasarım telefon, tablet ile bilgisayar ekranlarına otomatik uyum sağlamalıdır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section mb-5">
+            <h3 class="fw-bold mb-4"><i class="bi bi-list-check text-warning me-2"></i>Web Tasarımı Süreçleri (5 Aşama)</h3>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th style="width: 10%;">Adım</th>
+                            <th style="width: 25%;">Süreç Adı</th>
+                            <th>Yapılan Çalışmalar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge bg-warning text-dark">1. Adım</span></td>
+                            <td class="fw-bold">Planlama ve Analiz</td>
+                            <td>Sitenin amacı belirlenir, hedef kitle analiz edilir ve gerekli içerik listesi çıkarılır.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge bg-warning text-dark">2. Adım</span></td>
+                            <td class="fw-bold">Tel Kafes (Wireframe)</td>
+                            <td>Renk ve görsel eklenmeden önce sayfanın iskeleti ve kutuların yerleşimi taslak olarak çizilir.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge bg-warning text-dark">3. Adım</span></td>
+                            <td class="fw-bold">Görsel Tasarım (UI)</td>
+                            <td>Kurumsal renk paleti, yazı tipleri, ikonlar ve fotoğraflar yerleştirilerek arayüz tasarlanır.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge bg-warning text-dark">4. Adım</span></td>
+                            <td class="fw-bold">Kodlama (Geliştirme)</td>
+                            <td>Tasarım HTML, CSS ve Bootstrap gibi teknolojilerle çalışan web sayfalarına dönüştürülür.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge bg-warning text-dark">5. Adım</span></td>
+                            <td class="fw-bold">Test ve Yayınlama</td>
+                            <td>Farklı tarayıcı ve cihazlarda kırık link ile hız testleri yapılır, ardından alan adına (hosting) yüklenir.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu1.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: Web'in Tarihçesi</a>
+            <a href="konu3.html" class="btn btn-gold">Sonraki Konu: HTML Etiketleri <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

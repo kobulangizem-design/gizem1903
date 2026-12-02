@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. Hafta: HTML Etiketleri | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item active" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">3. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Temel <span class="text-gold">HTML Etiketleri</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Web sayfalarının iskeletini oluşturan HTML işaretleme dilinin temel yapısı, etiket yazım kuralları ve modern HTML5 semantik (anlamsal) blokları.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">HTML Nedir ve Etiketler Nasıl Çalışır?</h3>
+                    <p class="text-muted">
+                        <strong>HTML (HyperText Markup Language)</strong>, bir programlama dili değil, tarayıcılara sayfa içeriğinin nasıl yapılandırılacağını söyleyen bir <strong>işaretleme dilidir</strong>.
+                    </p>
+                    <p class="text-muted">
+                        HTML komutları <code>&lt;etiket&gt;</code> şeklinde büyüktür ve küçüktür işaretleri arasına yazılır. Çoğu etiket bir açılış (<code>&lt;p&gt;</code>) ve bir kapanış (<code>&lt;/p&gt;</code>) etiketinden oluşur. Ancak <code>&lt;br&gt;</code> veya <code>&lt;hr&gt;</code> gibi kendi kendini kapatan tekli etiketler de vardır.
+                    </p>
+                    <div class="p-3 bg-dark text-light rounded-3 font-monospace small">
+                        <span class="text-warning">&lt;etiket_adi ozellik="deger"&gt;</span>İçerik Buraya Gelir<span class="text-warning">&lt;/etiket_adi&gt;</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: #0f172a; color: #e2e8f0;">
+                        <h6 class="text-gold fw-bold mb-3"><i class="bi bi-file-earmark-code me-2"></i>Temel HTML5 Sayfa İskeleti</h6>
+                        <pre class="mb-0 text-light" style="font-size: 0.9rem;"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="tr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Sayfa Başlığı&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Merhaba Dünya!&lt;/h1&gt;
+    &lt;p&gt;İlk web sayfam.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">İskelet Etiketlerinin Görevleri</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <code class="text-gold fs-5 mb-2">&lt;!DOCTYPE html&gt;</code>
+                    <h6 class="text-white mb-2">Belge Türü Bildirimi</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Tarayıcıya bu dosyanın güncel HTML5 standartlarına göre yazıldığını bildirir ve sayfanın doğru yorumlanmasını sağlar.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <code class="text-gold fs-5 mb-2">&lt;html&gt; ... &lt;/html&gt;</code>
+                    <h6 class="text-white mb-2">Kök (Ana) Etiket</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Sayfadaki diğer tüm HTML etiketlerini kapsayan en dış çerçevedir. <code>lang="tr"</code> özelliği ile sayfa dili belirtilir.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <code class="text-gold fs-5 mb-2">&lt;head&gt; ... &lt;/head&gt;</code>
+                    <h6 class="text-white mb-2">Başlık ve Ayar Bölümü</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Kullanıcının sayfada doğrudan görmediği; sekme adı (<code>title</code>), karakter seti (<code>UTF-8</code>) ve CSS bağlantılarının yer aldığı alandır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <code class="text-gold fs-5 mb-2">&lt;body&gt; ... &lt;/body&gt;</code>
+                    <h6 class="text-white mb-2">Gövde (İçerik) Bölümü</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Tarayıcı penceresinde kullanıcıya gösterilen tüm metinler, resimler, tablolar, menüler ve videolar bu etiketin içine yazılır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section mb-5">
+            <h3 class="fw-bold mb-4"><i class="bi bi-layers text-warning me-2"></i>HTML5 Semantik (Anlamsal) Yapı Etiketleri</h3>
+            <p class="text-muted mb-4">
+                Modern web tasarımında her şeyi <code>&lt;div&gt;</code> ile bölmek yerine, arama motorlarının (SEO) ve tarayıcıların sayfa bölümlerini anlamasını kolaylaştıran anlamsal etiketler kullanılır:
+            </p>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th style="width: 20%;">Etiket</th>
+                            <th style="width: 25%;">Bölüm Adı</th>
+                            <th>Kullanım Amacı</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;header&gt;</code></td>
+                            <td>Üst Bilgi Alanı</td>
+                            <td>Sayfanın veya bir bölümün logosunu, ana başlığını ve tanıtım alanını barındırır.</td>
+                        </tr>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;nav&gt;</code></td>
+                            <td>Gezinme Menüsü</td>
+                            <td>Site içi veya site dışı ana yönlendirme bağlantılarını (menü linklerini) içerir.</td>
+                        </tr>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;main&gt;</code></td>
+                            <td>Ana İçerik Alanı</td>
+                            <td>Sayfanın asıl ve özgün içeriğini kapsar. Bir sayfada yalnızca bir kez kullanılır.</td>
+                        </tr>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;section&gt;</code></td>
+                            <td>İçerik Bölümü</td>
+                            <td>Sayfa içindeki tematik grupları (örneğin Hakkımızda, Hizmetler bölümleri) ayırır.</td>
+                        </tr>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;aside&gt;</code></td>
+                            <td>Yan Menü / Kenar Çubuğu</td>
+                            <td>Ana içerikle dolaylı ilgili yan bilgileri, duyuruları veya filtre menülerini tutar.</td>
+                        </tr>
+                        <tr>
+                            <td><code class="fw-bold text-dark">&lt;footer&gt;</code></td>
+                            <td>Alt Bilgi Alanı</td>
+                            <td>Sayfanın en altında telif hakkı, iletişim bilgileri ve hızlı linkleri barındırır.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu2.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: Tasarım Prensipleri</a>
+            <a href="konu4.html" class="btn btn-gold">Sonraki Konu: Metin Etiketleri <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

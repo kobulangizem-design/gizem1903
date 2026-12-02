@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10. Hafta: Bootstrap ve Responsive Tasarım | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item active" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">10. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Bootstrap ve <span class="text-gold">Responsive Tasarım</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Web sitelerinin bilgisayar, tablet ve akıllı telefon ekranlarına otomatik uyum sağlamasını mümkün kılan duyarlı (responsive) tasarım ilkeleri ve Bootstrap 5 kütüphanesi.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">Responsive (Duyarlı) Tasarım Nedir?</h3>
+                    <p class="text-muted">
+                        <strong>Responsive Web Tasarımı</strong>, bir web sitesinin açıldığı cihazın ekran genişliğine göre sayfa düzenini, yazı boyutlarını ve görsellerini otomatik olarak yeniden şekillendirmesidir.
+                    </p>
+                    <p class="text-muted">
+                        Bunun çalışabilmesi için HTML'in <code>&lt;head&gt;</code> bölümünde <code>viewport</code> meta etiketinin bulunması zorunludur; aksi halde mobil cihazlar sayfayı masaüstü gibi küçülterek gösterir.
+                    </p>
+                    <div class="p-3 bg-dark text-light rounded-3 font-monospace small">
+                        <span class="text-warning">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: #0f172a; color: white;">
+                        <h6 class="text-gold fw-bold mb-3"><i class="bi bi-grid-3x3-gap me-2"></i>Bootstrap 12 Sütunlu Izgara (Grid) Sistemi</h6>
+                        <p class="small text-light opacity-75">
+                            Bootstrap ekran genişliğini her satırda (<code>.row</code>) eşit <strong>12 sütuna</strong> böler. Bu sütunları birleştirerek farklı ekranlar için esnek yerleşimler kurarız:
+                        </p>
+                        <div class="row g-2 text-center text-dark fw-bold small">
+                            <div class="col-12 bg-warning p-2 rounded">.col-12 (Tam Genişlik)</div>
+                            <div class="col-6 bg-light p-2 rounded">.col-6 (%50)</div>
+                            <div class="col-6 bg-light p-2 rounded">.col-6 (%50)</div>
+                            <div class="col-4 bg-warning p-2 rounded">.col-4 (%33.3)</div>
+                            <div class="col-4 bg-warning p-2 rounded">.col-4 (%33.3)</div>
+                            <div class="col-4 bg-warning p-2 rounded">.col-4 (%33.3)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section mb-5">
+            <h3 class="fw-bold mb-4"><i class="bi bi-display text-warning me-2"></i>Bootstrap Ekran Kırılma Noktaları (Breakpoints)</h3>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Ekran Boyutu</th>
+                            <th>Sınıf Ön Eki</th>
+                            <th>Genişlik Aralığı</th>
+                            <th>Hedef Cihaz Türü</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold">Extra Small</td>
+                            <td><code>.col-</code></td>
+                            <td>&lt; 576px</td>
+                            <td>Dikey Akıllı Telefonlar</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Small</td>
+                            <td><code>.col-sm-</code></td>
+                            <td>&ge; 576px</td>
+                            <td>Yatay Akıllı Telefonlar</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Medium</td>
+                            <td><code>.col-md-</code></td>
+                            <td>&ge; 768px</td>
+                            <td>Tablet Ekranları</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Large</td>
+                            <td><code>.col-lg-</code></td>
+                            <td>&ge; 992px</td>
+                            <td>Dizüstü Bilgisayarlar (Laptop)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Extra Large</td>
+                            <td><code>.col-xl-</code></td>
+                            <td>&ge; 1200px</td>
+                            <td>Geniş Masaüstü Monitörler</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">Canlı Responsive Kutu Testi</h3>
+        <p class="text-muted mb-3">
+            Tarayıcı penceresini daralttığında aşağıdaki kutuların masaüstünde 3 sütun (<code>col-lg-4</code>), tablette 2 sütun (<code>col-md-6</code>), telefonda ise tek sütun (<code>col-12</code>) olarak alt alta dizildiğini gözlemleyebilirsin:
+        </p>
+        <div class="row g-3 mb-5 text-center">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-laptop text-gold fs-2 mb-2"></i>
+                    <h6 class="text-gold">Masaüstü Görünüm</h6>
+                    <small class="text-light opacity-75">col-lg-4 (Yan yana 3 kutu)</small>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-tablet text-gold fs-2 mb-2"></i>
+                    <h6 class="text-gold">Tablet Görünüm</h6>
+                    <small class="text-light opacity-75">col-md-6 (Yan yana 2 kutu)</small>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-phone text-gold fs-2 mb-2"></i>
+                    <h6 class="text-gold">Mobil Görünüm</h6>
+                    <small class="text-light opacity-75">col-12 (Tam genişlik 1 kutu)</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu9.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: CSS Menü İşlemleri</a>
+            <a href="index.html" class="btn btn-gold"><i class="bi bi-check2-circle me-2"></i>Projeyi Tamamla ve Anasayfaya Dön</a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

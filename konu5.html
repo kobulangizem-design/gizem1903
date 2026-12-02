@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. Hafta: Bağlantı (Köprü) Oluşturma | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item active" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="sayfa-basi" class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">5. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Bağlantı <span class="text-gold">(Köprü) Oluşturma</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Web sayfalarını birbirine bağlayan köprülerin (hyperlink) yapısı, hedef pencere ayarları, dosya yolları ve özel bağlantı türleri.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">Bağlantı (Link) Etiketi Nasıl Çalışır?</h3>
+                    <p class="text-muted">
+                        HTML'de kullanıcıyı başka bir sayfaya, web sitesine, dosyaya veya aynı sayfadaki farklı bir bölüme yönlendirmek için <code>&lt;a&gt;</code> (anchor) etiketi kullanılır.
+                    </p>
+                    <p class="text-muted">
+                        Bu etiketin en temel özelliği olan <code>href</code> (Hypertext Reference) parametresi, gidilecek hedef adresi belirtir. İki etiket arasına yazılan metin veya görsel ise kullanıcının tıklayacağı alanı oluşturur.
+                    </p>
+                    <div class="p-3 bg-dark text-light rounded-3 font-monospace small">
+                        <span class="text-warning">&lt;a href="konu6.html" target="_blank"&gt;</span>Sonraki Konuya Git<span class="text-warning">&lt;/a&gt;</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: #0f172a; color: white;">
+                        <h6 class="text-gold fw-bold mb-3"><i class="bi bi-window-plus me-2"></i>Target (Hedef) Özelliği Değerleri</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-3 pb-2 border-bottom border-secondary">
+                                <code class="text-warning">target="_self"</code>
+                                <p class="small text-light opacity-75 mb-0">Varsayılan ayardır. Bağlantıyı kullanıcının o an bulunduğu mevcut sekmede açar.</p>
+                            </li>
+                            <li class="mb-3 pb-2 border-bottom border-secondary">
+                                <code class="text-warning">target="_blank"</code>
+                                <p class="small text-light opacity-75 mb-0">Bağlantıyı tarayıcıda yeni bir sekmede veya pencerede açar. Dış site linklerinde tercih edilir.</p>
+                            </li>
+                            <li>
+                                <code class="text-warning">title="Açıklama"</code>
+                                <p class="small text-light opacity-75 mb-0">Fare imleci linkin üzerine getirildiğinde kullanıcıya küçük bir bilgi kutucuğu gösterir.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">Bağlantı Türleri ve Kullanım Örnekleri</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-globe text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Site Dışı (Mutlak) Link</h5>
+                    <p class="small text-light opacity-75">
+                        Başka bir web sitesine tam URL adresi (<code>https://...</code>) yazılarak verilen bağlantılardır.
+                    </p>
+                    <code class="bg-dark p-2 rounded text-warning small mt-auto">&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</code>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-folder2-open text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Site İçi (Göreceli) Link</h5>
+                    <p class="small text-light opacity-75">
+                        Aynı proje klasöründeki diğer HTML sayfalarına yalnızca dosya adı yazılarak verilen bağlantılardır.
+                    </p>
+                    <code class="bg-dark p-2 rounded text-warning small mt-auto">&lt;a href="index.html"&gt;Anasayfa&lt;/a&gt;</code>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-arrow-down-circle text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Sayfa İçi Çapa (ID)</h5>
+                    <p class="small text-light opacity-75">
+                        Uzun sayfalarda belirli bir bölüme hızlıca kaydırmak için <code>#id</code> işaretiyle kullanılır.
+                    </p>
+                    <a href="#sayfa-basi" class="btn btn-gold btn-sm mt-auto">Yukarı Çık (#sayfa-basi) ↑</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-envelope-at text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">E-Posta ve Telefon</h5>
+                    <p class="small text-light opacity-75">
+                        Tıklandığında varsayılan posta uygulamasını veya telefon aramasını başlatan özel protokollerdir.
+                    </p>
+                    <code class="bg-dark p-2 rounded text-warning small mt-auto">&lt;a href="mailto:bilgi@ornek.com"&gt;Mail At&lt;/a&gt;</code>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu4.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: Metin Etiketleri</a>
+            <a href="konu6.html" class="btn btn-gold">Sonraki Konu: Resimlerin Kullanımı <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

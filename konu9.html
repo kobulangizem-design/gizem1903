@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9. Hafta: CSS Menü İşlemleri | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item active" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">9. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Stil Şablonu <span class="text-gold">(CSS) Menü İşlemleri</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Standart HTML madde işaretli listelerinin modern yatay ve dikey gezinme çubuklarına (navbar) dönüştürülmesi, hover efektleri ve açılır menü tasarımı.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">Listeden Menüye Dönüşüm Mantığı</h3>
+                    <p class="text-muted">
+                        Web sitelerindeki gezinme menüleri temelinde birer <code>&lt;ul&gt;</code> (sırasız liste) ve içine yerleştirilmiş <code>&lt;a&gt;</code> (bağlantı) etiketlerinden oluşur. CSS kullanarak bu ham listeyi şık bir menüye çeviririz:
+                    </p>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item px-0"><code>list-style-type: none;</code>: Listenin başındaki madde işaretlerini (noktaları) kaldırır.</li>
+                        <li class="list-group-item px-0"><code>text-decoration: none;</code>: Linklerin altındaki varsayılan mavi çizgiyi temizler.</li>
+                        <li class="list-group-item px-0"><code>display: flex;</code> veya <code>inline-block</code>: Alt alta duran liste öğelerini yan yana sıralar.</li>
+                        <li class="list-group-item px-0"><code>a:hover { ... }</code>: Fare imleci menü öğesinin üzerine geldiğinde renk veya arka plan değişimi sağlar.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: #0f172a; color: #e2e8f0;">
+                        <h6 class="text-gold fw-bold mb-3"><i class="bi bi-menu-button-wide me-2"></i>Yatay Menü CSS Kod Örneği</h6>
+                        <pre class="mb-0 text-light" style="font-size: 0.88rem;"><code>ul.yatay-menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #0b1320;
+}
+
+ul.yatay-menu li a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+ul.yatay-menu li a:hover {
+    background-color: #e6c27a;
+    color: #0b1320;
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">Menü Türleri ve Kullanım Özellikleri</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-layout-navbar text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Yatay Menü (Navbar)</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Sayfanın en üstünde yer alan ve ana kategorileri yan yana dizen menü türüdür. <code>position: sticky; top: 0;</code> eklendiğinde sayfa kaydırılsa bile üstte sabit kalır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-layout-sidebar text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Dikey Menü (Sidebar)</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Yönetim panellerinde veya dokümantasyon sayfalarında sol kenarda yer alır. Linklere <code>display: block;</code> verilerek tüm satırın tıklanabilir olması sağlanır.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card topic-card p-4">
+                    <i class="bi bi-menu-down text-gold fs-2 mb-3"></i>
+                    <h5 class="text-gold">Açılır Menü (Dropdown)</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Ana başlığın içine yerleştirilen alt listenin <code>display: none;</code> ile gizlenip, ana başlığın üzerine gelindiğinde (<code>:hover</code>) <code>display: block;</code> ile görünür yapılmasıdır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu8.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: CSS Temelleri</a>
+            <a href="konu10.html" class="btn btn-gold">Sonraki Konu: Bootstrap ve Responsive <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

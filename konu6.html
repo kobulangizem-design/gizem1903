@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6. Hafta: Resimlerin Kullanımı ve Düzenlenmesi | WebLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>WebLab
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Anasayfa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (1-5)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="konu1.html">1. Web'in Tarihçesi ve Yapısı</a></li>
+                            <li><a class="dropdown-item" href="konu2.html">2. Tasarım Prensipleri</a></li>
+                            <li><a class="dropdown-item" href="konu3.html">3. HTML Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu4.html">4. Metin ve Görünüm Etiketleri</a></li>
+                            <li><a class="dropdown-item" href="konu5.html">5. Bağlantı (Köprü) Oluşturma</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Ders Konuları (6-10)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item active" href="konu6.html">6. Resimlerin Kullanımı</a></li>
+                            <li><a class="dropdown-item" href="konu7.html">7. Tablo İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu8.html">8. CSS Temelleri ve Özellikleri</a></li>
+                            <li><a class="dropdown-item" href="konu9.html">9. CSS Menü İşlemleri</a></li>
+                            <li><a class="dropdown-item" href="konu10.html">10. Bootstrap ve Responsive</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="index.html" class="btn btn-gold"><i class="bi bi-house-door me-1"></i>Anasayfa</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background-color: #0b1320; color: white;">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">6. HAFTA DERS İÇERİĞİ</span>
+            <h1 class="display-5 fw-bold">Resimlerin <span class="text-gold">Kullanımı ve Düzenlenmesi</span></h1>
+            <p class="lead text-light opacity-75 mt-3 col-lg-8">
+                Web sayfalarını görsel açıdan zenginleştiren resim ekleme etiketleri, erişilebilirlik kuralları, dosya formatları ve boyutlandırma teknikleri.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="about-section mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">HTML'de Resim Ekleme Mantığı</h3>
+                    <p class="text-muted">
+                        Web sayfalarına görsel yerleştirmek için kendi kendini kapatan <code>&lt;img&gt;</code> etiketi kullanılır. Bu etiketin sorunsuz çalışabilmesi için iki zorunlu parametreye ihtiyacı vardır:
+                    </p>
+                    <ul class="list-group list-group-flush mb-3">
+                        <li class="list-group-item px-0">
+                            <code>src</code> (Source): Görselin bulunduğu dosya yolunu veya internet adresini belirtir.
+                        </li>
+                        <li class="list-group-item px-0">
+                            <code>alt</code> (Alternative Text): Görsel yüklenemediğinde ekranda görünen ve görme engelli ekran okuyucularının seslendirdiği açıklama metnidir.
+                        </li>
+                    </ul>
+                    <div class="p-3 bg-dark text-light rounded-3 font-monospace small">
+                        <span class="text-warning">&lt;img src="resimler/manzara.jpg" alt="Doğa Manzarası" width="400"&gt;</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-4 shadow" alt="Tasarım ve Görsel Düzenleme">
+                        <span class="badge bg-dark text-warning position-absolute bottom-0 start-0 m-3 px-3 py-2">
+                            Örnek: class="img-fluid rounded-4"
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold mb-4">Web Tasarımında Görsel Formatları</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <span class="text-gold fw-bold fs-4 mb-2">JPEG / JPG</span>
+                    <h6 class="text-white-50 mb-3">Fotoğraflar İçin İdeal</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Milyonlarca rengi destekler ve dosya boyutunu küçülterek hızlı yükleme sağlar. Ancak şeffaf (transparan) arka planı desteklemez.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <span class="text-gold fw-bold fs-4 mb-2">PNG</span>
+                    <h6 class="text-white-50 mb-3">Şeffaf Arka Planlar</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Kayıpsız sıkıştırma sunar ve arka planı şeffaf (saydam) görselleri destekler. Logolar, ikonlar ve arayüz öğeleri için tercih edilir.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <span class="text-gold fw-bold fs-4 mb-2">SVG</span>
+                    <h6 class="text-white-50 mb-3">Vektörel ve Keskin</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Matematiksel kod tabanlı vektör formatıdır. Ne kadar büyütülürse büyütülsün piksel bozulması veya bulanıklaşma yaşanmaz.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card topic-card p-4">
+                    <span class="text-gold fw-bold fs-4 mb-2">WebP</span>
+                    <h6 class="text-white-50 mb-3">Modern Web Standardı</h6>
+                    <p class="small text-light opacity-75 mb-0">
+                        Google tarafından geliştirilen, hem şeffaflığı destekleyen hem de JPG ve PNG'ye göre çok daha düşük dosya boyutu sunan yeni nesil formattır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section mb-5">
+            <h3 class="fw-bold mb-4"><i class="bi bi-sliders text-warning me-2"></i>Resim Düzenleme ve Hizalama Özellikleri</h3>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th style="width: 25%;">Özellik / Sınıf</th>
+                            <th>Görevi ve Kullanımı</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>width</code> ve <code>height</code></td>
+                            <td>Görselin piksel (px) veya yüzde (%) cinsinden genişlik ve yüksekliğini belirler. Orantıyı bozmamak için genelde yalnızca genişlik verilir.</td>
+                        </tr>
+                        <tr>
+                            <td><code>border-radius</code></td>
+                            <td>CSS ile görselin köşelerini yumuşatır; <code>50%</code> değeri verildiğinde kare bir fotoğrafı tam daire (avatar) haline getirir.</td>
+                        </tr>
+                        <tr>
+                            <td><code>object-fit: cover;</code></td>
+                            <td>Sabit boyutlu kutulara yerleştirilen fotoğrafların basık veya uzamış görünmesini engeller, çerçeveye orantılı şekilde sığdırır.</td>
+                        </tr>
+                        <tr>
+                            <td><code>class="img-fluid"</code></td>
+                            <td>Bootstrap sınıfıdır. Görsele <code>max-width: 100%; height: auto;</code> uygulayarak mobil ekranlarda taşmasını engeller.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+            <a href="konu5.html" class="btn btn-outline-dark rounded-pill px-4"><i class="bi bi-arrow-left me-2"></i>Önceki: Bağlantı Oluşturma</a>
+            <a href="konu7.html" class="btn btn-gold">Sonraki Konu: Tablo İşlemleri <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-center">
+        <div class="container">
+            <h5 class="text-gold fw-bold mb-3"><i class="bi bi-code-slash me-2"></i>WebLab</h5>
+            <p class="small mb-3">Web Tasarımı Dersi 10. Hafta Dönem Projesi</p>
+            <hr class="border-secondary">
+            <p class="small mb-0">&copy; 2026 Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
